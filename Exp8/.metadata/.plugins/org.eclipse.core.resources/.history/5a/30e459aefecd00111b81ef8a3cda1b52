@@ -1,0 +1,15 @@
+spring.application.name=API-Gateway
+server.port=8080
+
+
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka/
+eureka.client.register-with-eureka=true
+eureka.client.fetch-registry=true
+
+spring.cloud.gateway.server.webflux.routes[0].id=inventory-service-1
+spring.cloud.gateway.server.webflux.routes[0].uri=lb://inventory-service-1
+spring.cloud.gateway.server.webflux.routes[0].predicates[0]=Path=/inventory/**
+
+spring.cloud.gateway.server.webflux.routes[1].id=inventory-service-2
+spring.cloud.gateway.server.webflux.routes[1].uri=lb://inventory-service-2
+spring.cloud.gateway.server.webflux.routes[1].predicates[0]=Path=/inventory/**

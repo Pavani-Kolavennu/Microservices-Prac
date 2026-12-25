@@ -1,0 +1,12 @@
+{"logTime": "0830/112754", "session": "START"}
+{"logTime": "0830/115000", "session": "END"}
+{"logTime": "0830/120717", "session": "START"}
+{"logTime": "0830/120720", "session": "END"}
+{"logTime": "0830/120723", "session": "START"}
+{"logTime": "0830/121018", "session": "END"}
+{"logTime": "1012/142457", "session": "START"}
+{"logTime": "1012/142457", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1012/153348", "session": "END"}
+{"logTime": "1012/172319", "session": "START"}
+{"logTime": "1012/172319", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1012/172612", "session": "END"}

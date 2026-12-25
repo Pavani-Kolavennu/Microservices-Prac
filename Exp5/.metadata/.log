@@ -1,0 +1,258 @@
+!SESSION 2026-09-25 19:29:32.404 -----------------------------------------------
+eclipse.buildId=4.38.0.202512052019
+java.version=25.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.springtools -javaagent:lombok.jar
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.springtools -javaagent:lombok.jar
+
+!ENTRY ch.qos.logback.classic 1 0 2026-09-25 19:31:16.233
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-09-25 19:54:05.964
+!MESSAGE Logback config file: C:\Users\ADMIN\OneDrive\Desktop\SOA\Skill Exp\Exp5\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-09-25 19:54:06.407
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-09-25 19:54:06.407
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-09-25 19:54:06.958
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-09-25 19:54:06.958
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-09-25 19:54:27.316
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\ADMIN'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui.workbench 4 0 2026-09-25 19:54:29.169
+!MESSAGE Failed to obtain 'WinDefend' service state
+!STACK 0
+java.io.IOException: Process timed-out and it was attempted to forcefully terminate it
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runProcess(WindowsDefenderConfigurator.java:395)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runPowershell(WindowsDefenderConfigurator.java:369)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.isWindowsDefenderServiceRunning(WindowsDefenderConfigurator.java:302)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runExclusionCheck(WindowsDefenderConfigurator.java:159)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.lambda$0(WindowsDefenderConfigurator.java:106)
+	at org.eclipse.core.runtime.jobs.Job$2.run(Job.java:187)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SESSION 2026-10-12 22:56:14.170 -----------------------------------------------
+eclipse.buildId=4.38.0.202512052019
+java.version=25.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.springtools -javaagent:lombok.jar
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.springtools -javaagent:lombok.jar -data C:\Users\ADMIN\OneDrive\Desktop\SOA\Skill Exp\Exp5
+
+!ENTRY ch.qos.logback.classic 1 0 2026-10-12 22:56:17.977
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-10-12 22:56:20.408
+!MESSAGE Logback config file: C:\Users\ADMIN\OneDrive\Desktop\SOA\Skill Exp\Exp5\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-10-12 22:56:21.275
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-10-12 22:56:21.275
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-10-12 22:56:21.767
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-10-12 22:56:21.767
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-10-12 22:56:31.123
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\ADMIN'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui.workbench 4 0 2026-10-12 22:56:32.120
+!MESSAGE Failed to obtain 'WinDefend' service state
+!STACK 0
+java.io.IOException: Process timed-out and it was attempted to forcefully terminate it
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runProcess(WindowsDefenderConfigurator.java:395)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runPowershell(WindowsDefenderConfigurator.java:369)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.isWindowsDefenderServiceRunning(WindowsDefenderConfigurator.java:302)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runExclusionCheck(WindowsDefenderConfigurator.java:159)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.lambda$0(WindowsDefenderConfigurator.java:106)
+	at org.eclipse.core.runtime.jobs.Job$2.run(Job.java:187)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:08.236
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:08.237
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:08.239
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:08.240
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:09.684
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:09.686
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:09.687
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-10-12 22:57:09.687
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.334
+!MESSAGE 22:57:13.309 [Simple-Language-Server main thread] INFO  o.s.i.v.b.a.BootVersionValidationConfig - Started Boot Version reconciler
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.482
+!MESSAGE 22:57:13.462 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleLanguageServer - Initialization completed after 5044 ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.485
+!MESSAGE 22:57:13.484 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.BootJavaLanguageServerComponents - update live process tracker settings - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.496
+!MESSAGE 22:57:13.495 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.503
+!MESSAGE 22:57:13.496 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - done
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.509
+!MESSAGE 22:57:13.496 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - update settings of spring indexer - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.510
+!MESSAGE 22:57:13.496 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - update settings of spring indexer - done
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.511
+!MESSAGE 22:57:13.496 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.BootJavaLanguageServerComponents - update live process tracker settings - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.512
+!MESSAGE 22:57:13.497 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.BootJavaLanguageServerComponents - update live process tracker settings - done
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.512
+!MESSAGE 22:57:13.497 [Simple-Language-Server main thread] INFO  o.s.i.v.b.a.BootLanguageServerInitializer - Triggering reconcile on all open documents
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.513
+!MESSAGE 22:57:13.498 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.514
+!MESSAGE 22:57:13.498 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - done
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.573
+!MESSAGE WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.574
+!MESSAGE WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/D:/sts-5.0.0.RELEASE/plugins/org.springframework.tooling.boot.ls_2.0.0.202512051827/servers/spring-boot-language-server/lib/guava-31.1-jre.jar)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.575
+!MESSAGE WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.576
+!MESSAGE WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:13.630
+!MESSAGE 22:57:13.624 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: skill5-apiCors-service took ms: 56
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:14.094
+!MESSAGE 22:57:14.093 [Project-Reconciler-1] INFO  o.s.i.v.boot.app.RestTemplateFactory - Environment size: 43
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:15.313
+!MESSAGE 22:57:15.312 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - reconciling stats - counter: 3
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:16.591
+!MESSAGE 22:57:16.257 [Project-Reconciler-1] INFO  o.s.i.v.boot.app.RestTemplateFactory - Env var https_proxy: null
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:59.303
+!MESSAGE 22:57:59.300 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:59.572
+!MESSAGE 22:57:59.571 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:59.634
+!MESSAGE 22:57:59.631 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:59.718
+!MESSAGE 22:57:59.717 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:59.720
+!MESSAGE 22:57:59.719 [pool-3-thread-4] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:57:59.812
+!MESSAGE 22:57:59.811 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:00.127
+!MESSAGE 22:57:59.926 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:00.154
+!MESSAGE 22:58:00.152 [pool-3-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:11.239
+!MESSAGE 22:58:11.239 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:11.246
+!MESSAGE 22:58:11.245 [pool-3-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:11.260
+!MESSAGE 22:58:11.259 [pool-3-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:11.321
+!MESSAGE 22:58:11.320 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:11.747
+!MESSAGE 22:58:11.327 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:11.753
+!MESSAGE 22:58:11.751 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:11.782
+!MESSAGE 22:58:11.775 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:12.126
+!MESSAGE 22:58:12.118 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:12.131
+!MESSAGE 22:58:12.129 [pool-3-thread-4] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:30.872
+!MESSAGE 22:58:30.871 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 1
+
+!ENTRY org.eclipse.jface 2 0 2026-10-12 22:58:31.170
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-10-12 22:58:31.170
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 22:58:31.590
+!MESSAGE 22:58:31.589 [Reconciler-1] INFO  o.s.i.v.b.m.SpringPropertiesIndexManager - Indexing Spring Boot Properties for skill5-apiCors-service DONE
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 23:06:01.687
+!MESSAGE 22:58:34.281 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 23:06:01.784
+!MESSAGE 23:06:01.783 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 23:07:04.157
+!MESSAGE 23:06:01.794 [pool-3-thread-5] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - hover computation done in 125ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-10-12 23:07:40.556
+!MESSAGE 23:07:40.464 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/ADMIN/OneDrive/Desktop/SOA/Skill%20Exp/Exp5/skill5-apiCors-service/src/main/java/com/api/ProfileController.java

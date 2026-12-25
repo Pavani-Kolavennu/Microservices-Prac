@@ -1,0 +1,5 @@
+package com.fooddeliver.order_service;
+
+public class Order {
+
+}

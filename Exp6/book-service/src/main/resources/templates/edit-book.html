@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title>Update Book</title>
+
+</head>
+
+<body>
+
+<h1>Update Book</h1>
+
+<form action="/update"
+      method="post"
+      th:object="${book}">
+
+    <input type="hidden"
+           th:field="*{id}">
+
+
+    <label>Title:</label>
+
+    <input type="text"
+           th:field="*{title}">
+
+    <br><br>
+
+
+    <label>Author:</label>
+
+    <input type="text"
+           th:field="*{author}">
+
+    <br><br>
+
+
+    <label>ISBN:</label>
+
+    <input type="text"
+           th:field="*{isbn}">
+
+    <br><br>
+
+
+    <button type="submit">
+        Update Book
+    </button>
+
+</form>
+
+<br>
+
+<a href="/books">View Books</a>
+
+</body>
+
+</html>

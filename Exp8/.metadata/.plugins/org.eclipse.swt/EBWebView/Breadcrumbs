@@ -1,0 +1,68 @@
+0:07:59 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+0:07:59 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+0:07:59 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:07:59 Microsoft.UnloadController.ClearUnloadState
+0:07:59 Browser12 Close Tab12 at 0
+0:07:59 Tab12 WebContentsDestroyed
+0:07:59 Microsoft.Shutdown.OnWindowClosing
+0:07:59 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:07:59 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:07:59 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:07:59 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:07:59 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:07:59 Widget Closed: WebView2MinimalFrame
+0:07:59 Microsoft.UnloadController.TabStripEmpty
+0:07:59 Widget Closed: WebView2MinimalFrame
+0:07:59 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:07:59 Microsoft.Shutdown.OnWindowClosing
+0:07:59 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:07:59 Microsoft.Browser_Removed
+0:07:59 Widget Closed: WebView2MinimalFrame
+0:07:59 Microsoft.BrowserList.AddBrowser
+0:07:59 Browser13 Insert active Tab13 at 0
+0:07:59 Tab13 StartNav66 #auto_toplevel
+0:07:59 Tab13 StartNav67 #typed
+0:07:59 Tab13 FinishNav67 ERR_ABORTED
+0:07:59 Tab13 StartNav68 #typed
+0:07:59 Tab13 FinishNav66
+0:07:59 Tab13 PageLoad
+0:07:59 Tab13 FinishNav68
+0:07:59 Tab13 PageLoad
+0:08:00 Tab13 StartNav69 #typed
+0:08:00 Tab13 FinishNav69 ERR_ABORTED
+0:08:00 Tab13 StartNav70 #typed
+0:08:00 Tab13 FinishNav70
+0:08:00 Tab13 PageLoad
+0:09:54 Tab13 StartNav71 #typed
+0:09:54 Tab13 FinishNav71
+0:09:54 Tab13 PageLoad
+0:11:48 Tab13 StartNav72 #typed
+0:11:48 Tab13 FinishNav72
+0:11:48 Tab13 PageLoad
+0:11:53 Tab13 StartNav73 #typed
+0:11:53 Tab13 FinishNav73
+0:11:53 Tab13 PageLoad
+0:11:55 Tab13 StartNav74 #typed
+0:11:55 Tab13 FinishNav74
+0:11:55 Tab13 PageLoad
+0:12:23 Tab13 StartNav75 #typed
+0:12:23 Tab13 FinishNav75
+0:12:23 Tab13 PageLoad
+0:12:41 Tab13 StartNav76 #typed
+0:12:41 Tab13 FinishNav76 ERR_ABORTED
+0:12:41 Tab13 StartNav77 #typed
+0:12:41 Tab13 FinishNav77
+0:12:41 Tab13 PageLoad
+0:12:43 Tab13 StartNav78 #typed
+0:12:43 Tab13 FinishNav78
+0:12:43 Tab13 PageLoad
+0:12:47 Tab13 StartNav79 #typed
+0:12:47 Tab13 FinishNav79
+0:12:47 Tab13 PageLoad
+0:13:35 Tab13 StartNav80 #typed
+0:13:35 Tab13 FinishNav80
+0:13:35 Tab13 PageLoad
+0:13:52 Tab13 StartNav81 #typed
+0:13:52 Tab13 FinishNav81
+0:13:52 Tab13 PageLoad
+0:26:28 Microsoft.Shutdown.OnWindowClosing

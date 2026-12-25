@@ -1,0 +1,23 @@
+package com.fooddeliver.restaurant_service;
+
+
+import java.util.List;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+
+@RestController
+public class RestaurantController {
+
+    private final RestaurantService service;
+
+    public RestaurantController(RestaurantService service) {
+        this.service = service;
+    }
+
+    @GetMapping("/restaurants")
+    public List<Restaurant> getRestaurants() {
+        return service.getAllRestaurants();
+    }
+}
